@@ -1,0 +1,21 @@
+// config.h
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// Configuration parameters for the simulator
+#define NUM_SIMULATIONS 10000
+#define SIMULATION_TIME_FRAMES 30
+#define REPORT_INTERVAL 1000
+#define MIN_INVESTMENT 10000
+#define MAX_INVESTMENT 500000
+#define MIN_INCOME 30000
+#define MAX_INCOME 150000
+#define INCOME_INCREASE_RATE 1.01
+#define INCOME_DECREASE_RATE 0.99
+#define INCOME_STABILITY 0.05
+#define INVESTMENT_VARIANCE 0.05
+#define INVESTMENT_COVARIANCE 0.01
+#define TOLERANCE 0.0001
+#define SEED 42
+
+#endif // CONFIG_H

@@ -1,0 +1,17 @@
+int main() {
+    printf("Running test suite...
+");
+    int result = 0;
+
+    result |= system("make test");
+
+    if (result == 0) {
+        printf("All tests passed!
+");
+    } else {
+        printf("Some tests failed.
+");
+    }
+
+    return result;
+}

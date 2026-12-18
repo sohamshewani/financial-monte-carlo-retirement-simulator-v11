@@ -1,0 +1,5 @@
+#!/bin/sh
+
+cd /path/to/source/code
+make
+./simulator
